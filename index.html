@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>html fernandes</title>
-   <link rel="stylesheet" href="style.css">
+    <title>Fernandes | Portfólio</title>
+    <link rel="stylesheet" href="saida.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <h1>Fernandes</h1>
         <h2>Estudante de Informática</h2>
         <nav>
-            <a href="index.html">Início</a>
+            <a href="index.html" class="ativo">Início</a>
             <a href="sobre.html">Sobre Mim</a>
             <a href="contato.html">Contato</a>
         </nav>
@@ -19,23 +20,34 @@
 
     <main>
         <section>
-            <img src="fotos/fotosozinho.jpg" class="lamellofoto">
+            <div class="flip-container">
+                <div class="flip-card">
+                    <div class="flip-front">
+                        <img src="fotos/fotosozinho.jpg" alt="Foto de Fernandes" class="lamellofoto">
+                    </div>
+                    <div class="flip-back">
+                        <h3>Fernandes</h3>
+                        <p>16 anos • Dev em formação</p>
+                        <span>EEEP Jeová Costa Lima</span>
+                        <a href="https://github.com/fallenzky" target="_blank">Ver GitHub</a>
+                    </div>
+                </div>
+            </div>
 
-            <p>olá, Meu nome é Fernandes e tenho 16 anos,<br>
-            atualmente sou estudante do curso de Informática na EEEP Jeová Costa Lima</p>
+            <p>Olá, meu nome é <span class="destaque">Fernandes</span> e tenho 16 anos,<br>
+            atualmente sou estudante do curso de Informática na EEEP Jeová Costa Lima.</p>
         </section>
 
         <section>
-            <h2>já utilizei as seguintes linguagens de programação:</h2>
+            <h2>Já utilizei as seguintes linguagens de programação:</h2>
             <div class="tech-section">
-
                 <div class="tech-card">
-                    <img src="fotos/html.webp" alt="HTML">
+                    <img src="fotos/HTML5_logo_and_wordmark.svg.webp" alt="HTML">
                     <span>HTML</span>
                 </div>
 
                 <div class="tech-card">
-                    <img src="fotos/css.png" alt="CSS">
+                    <img src="fotos/css3-logo-png_seeklogo-186678.png" alt="CSS">
                     <span>CSS</span>
                 </div>
 
@@ -57,9 +69,8 @@
         </section>
 
         <section>
-            <h2>tenho experiencia com as ferramentas a seguir:</h2>
+            <h2>Tenho experiência com as ferramentas a seguir:</h2>
             <div class="tech-section">
-
                 <div class="tech-card">
                     <img src="fotos/vscode.png" alt="Visual Studio Code">
                     <span>VS Code</span>
@@ -72,18 +83,60 @@
 
                 <div class="tech-card">
                     <img src="fotos/claude-ai-logo.png" alt="Claude">
-                    <span>claude</span>
+                    <span>Claude</span>
+                </div>
+
+                <div class="tech-card">
+                    <img src="fotos/tailwind.png" alt="Tailwind">
+                    <span>Tailwind</span>
                 </div>
             </div>
         </section>
 
-        <section>
-            <h2>link para git e repositorios:</h2>
-            <h3><a href="https://github.com/fallenzky" target="_blank">GitHub</a></h3>
-
-            <h3><a href="https://github.com/Gb2212/Php-fefe-e-gugu.git" target="_blank">Atividades de PHP</a></h3>
+        <section class="links-section">
+            <h2>Link para Git e repositórios:</h2>
+            <div class="repo-links">
+                <a href="https://github.com" target="_blank" class="btn-repo">GitHub</a>
+                <a href="https://github.com" target="_blank" class="btn-repo">Atividades de PHP</a>
+            </div>
         </section>
     </main>
+<section class="projetos-section">
+    <h2>Projetos & Repositórios em Destaque:</h2>
+
+    <div class="projetos-grid">
+        <!-- Projeto 1 -->
+        <div class="projeto-card">
+            <div class="projeto-topo">
+                <span class="projeto-pasta">📁 Back-end</span>
+                <span class="projeto-status">Concluído</span>
+            </div>
+            <h3>Atividades de PHP</h3>
+            <p>Coleção de exercícios práticos de lógica, formulários e programação web desenvolvidos em PHP.</p>
+            <div class="projeto-tags">
+                <span>PHP</span>
+                <span>Lógica</span>
+            </div>
+            <a href="https://github.com/Gb2212/Php-fefe-e-gugu.git" target="_blank" class="btn-projeto">Ver Código ↗</a>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="projeto-card">
+            <div class="projeto-topo">
+                <span class="projeto-pasta">📁 Front-end</span>
+                <span class="projeto-status">Em evolução</span>
+            </div>
+            <h3>Portfólio Pessoal</h3>
+            <p>Site autoral responsivo com cartão 3D interativo, janela de código e tema monocromático em CSS puro.</p>
+            <div class="projeto-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>UI Design</span>
+            </div>
+            <a href="https://github.com/fallenzky" target="_blank" class="btn-projeto">Perfil GitHub ↗</a>
+        </div>
+    </div>
+</section>
 
     <footer>©2026 Fernandes – Portfólio de HTML/CSS.</footer>
 </body>
