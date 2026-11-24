@@ -4,28 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Mim - Fernandes</title>
+    <link rel="stylesheet" href="saida.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <nav>
             <a href="index.html">Início</a>
-            <a href="sobre.html">Sobre Mim</a>
+            <a href="sobre.html" class="ativo">Sobre Mim</a>
             <a href="contato.html">Contato</a>
         </nav>
     </header>
 
     <main>
-        <section>
-            <img src="fotos/fotojogo.jpg" alt="sua foto aqui" class="lamellofoto">
+        <section class="sobre-container">
+            <img src="fotos/fotocomamigos.jpg" alt="Foto de Fernandes com amigos" class="lamellofoto">
 
-            <h2>minha história:</h2>
+            <div class="code-window">
+                <div class="window-header">
+                    <div class="window-dots">
+                        <span class="dot-red"></span>
+                        <span class="dot-yellow"></span>
+                        <span class="dot-green"></span>
+                    </div>
+                    <div class="window-tab">sobre-fernandes.php</div>
+                </div>
 
-            <p>meu nome é Fernandes, e escolhi o curso porque sempre me interessei na área da tecnologia</p>
-
-            <p>gosto de tecnologia desde pequeno, e cada vez me interesso mais pelo assunto</p>
-
-            <p>estou aprendendo php, python, html/css e hardware</p>
+                <div class="window-body">
+                    <div class="code-line"><span class="code-tag">&lt;?php</span></div>
+                    <div class="code-line"><span class="code-comment">// Minha história na tecnologia</span></div>
+                    <div class="code-line"><span class="code-var">$nome</span> = <span class="code-string">"Fernandes"</span>;</div>
+                    <div class="code-line"><span class="code-var">$idade</span> = <span class="code-number">16</span>;</div>
+                    <div class="code-line"><span class="code-var">$escola</span> = <span class="code-string">"EEEP Jeová Costa Lima"</span>;</div>
+                    <div class="code-line">&nbsp;</div>
+                    <div class="code-line"><span class="code-keyword">echo</span> <span class="code-string">"Escolhi o curso de Informática porque sempre me interessei pela área da tecnologia."</span>;</div>
+                    <div class="code-line"><span class="code-keyword">echo</span> <span class="code-string">"Gosto de tecnologia desde pequeno, e cada vez me interesso mais pelo assunto."</span>;</div>
+                    <div class="code-line">&nbsp;</div>
+                    <div class="code-line"><span class="code-var">$aprendendo</span> = [<span class="code-string">"PHP"</span>, <span class="code-string">"Python"</span>, <span class="code-string">"HTML/CSS"</span>, <span class="code-string">"Hardware"</span>];</div>
+                    <div class="code-line"><span class="code-tag">?&gt;</span><span class="cursor-blink">|</span></div>
+                </div>
+            </div>
         </section>
     </main>
 
